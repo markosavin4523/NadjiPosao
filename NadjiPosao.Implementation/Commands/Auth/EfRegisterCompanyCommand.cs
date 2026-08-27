@@ -53,6 +53,7 @@ namespace NadjiPosao.Implementation.Commands.Auth
             company.PhoneNumber = data.PhoneNumber;
             company.CityId = data.CityId;
             company.Name = data.Name;
+            company.Description = data.Description;
 
 
             _ctx.Users.Add(user);

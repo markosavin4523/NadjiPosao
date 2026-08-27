@@ -18,6 +18,8 @@ namespace NadjiPosao.Application.DTO.Response
 
         public string Message { get; set; }
 
+        public string Status { get; set; }
+
         public string Email { get; set; }
 
         public string CreatedAt { get; set; }

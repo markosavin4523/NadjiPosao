@@ -51,6 +51,13 @@ namespace NadjiPosao.API.Controllers
             _handler.ExecuteCommand(command, dto);
             return StatusCode(201);
         }
-        
+        [HttpDelete("{id}")]
+        [Authorize]
+        public IActionResult Delete([FromServices] IDeleteJobPositionCommand cmd,
+                            int id)
+        {
+            _handler.ExecuteCommand(cmd, id);
+            return NoContent();
+        }
     }
 }

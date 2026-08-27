@@ -50,6 +50,7 @@ namespace NadjiPosao.Implementation.Queries.CompanyQueries
                 CV = x.CvPath,
                 Message = x.Message,
                 Email = x.User != null ? x.User.Email : "",
+                Status = x.Status.Name,
                 CreatedAt = x.CreatedAt.ToString("dd.MM.yyyy.")
             });
 

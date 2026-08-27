@@ -48,6 +48,7 @@ namespace NadjiPosao.Implementation.Commands.CompanyCommands
             _ctx.JobPositions.Add(job);
             _ctx.SaveChanges();
 
+
         }
     }
 }

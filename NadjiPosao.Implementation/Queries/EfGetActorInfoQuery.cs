@@ -51,8 +51,9 @@ namespace NadjiPosao.Implementation.Queries
                 Email = user.Email,
                 Name = user.CompanyInfo?.Name ?? "",
                 Address = user.CompanyInfo?.Address ?? "",
-                CityId = user.CompanyInfo?.CityId ?? 1,
-                PhoneNumber = user.CompanyInfo?.PhoneNumber ?? ""
+                City = user.CompanyInfo?.City.Name ?? "",
+                PhoneNumber = user.CompanyInfo?.PhoneNumber ?? "",
+                Description = user.CompanyInfo?.Description ?? ""
             };
         }
     }
