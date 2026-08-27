@@ -1,0 +1,11 @@
+## Build i kompajlirani fajlovi
+bin/
+obj/
+[Db]g/
+
+## Visual Studio & IDE fajlovi
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo

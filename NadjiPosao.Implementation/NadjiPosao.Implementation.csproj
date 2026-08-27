@@ -1,0 +1,35 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Emails\templates\activation.html" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="Emails\templates\activation.html">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="BCrypt.Net-Next" Version="4.2.0" />
+    <PackageReference Include="FluentValidation" Version="12.1.1" />
+    <PackageReference Include="Handlebars.Net" Version="2.4.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\NadjiPosao.Application\NadjiPosao.Application.csproj" />
+    <ProjectReference Include="..\NadjiPosao.DataAcess\NadjiPosao.DataAcess.csproj" />
+    <ProjectReference Include="..\NadjiPosao.Domain\NadjiPosao.Domain.csproj" />
+  </ItemGroup>
+	<ItemGroup>
+		<None Update="Emails\templates\*.html">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</None>
+	</ItemGroup>
+</Project>

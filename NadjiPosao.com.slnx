@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="NadjiPosao.API/NadjiPosao.API.csproj" />
+  <Project Path="NadjiPosao.Application/NadjiPosao.Application.csproj" />
+  <Project Path="NadjiPosao.DataAcess/NadjiPosao.DataAcess.csproj" />
+  <Project Path="NadjiPosao.Domain/NadjiPosao.Domain.csproj" />
+  <Project Path="NadjiPosao.Implementation/NadjiPosao.Implementation.csproj" />
+</Solution>

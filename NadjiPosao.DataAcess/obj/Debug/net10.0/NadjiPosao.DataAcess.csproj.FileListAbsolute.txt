@@ -1,0 +1,17 @@
+C:\Users\Marko\source\repos\NadjiPosao.com\NadjiPosao.DataAcess\bin\Debug\net10.0\NadjiPosao.DataAcess.deps.json
+C:\Users\Marko\source\repos\NadjiPosao.com\NadjiPosao.DataAcess\bin\Debug\net10.0\NadjiPosao.DataAcess.runtimeconfig.json
+C:\Users\Marko\source\repos\NadjiPosao.com\NadjiPosao.DataAcess\bin\Debug\net10.0\NadjiPosao.DataAcess.dll
+C:\Users\Marko\source\repos\NadjiPosao.com\NadjiPosao.DataAcess\bin\Debug\net10.0\NadjiPosao.DataAcess.pdb
+C:\Users\Marko\source\repos\NadjiPosao.com\NadjiPosao.DataAcess\bin\Debug\net10.0\NadjiPosao.Domain.dll
+C:\Users\Marko\source\repos\NadjiPosao.com\NadjiPosao.DataAcess\bin\Debug\net10.0\NadjiPosao.Domain.pdb
+C:\Users\Marko\source\repos\NadjiPosao.com\NadjiPosao.DataAcess\obj\Debug\net10.0\NadjiPosao.DataAcess.csproj.AssemblyReference.cache
+C:\Users\Marko\source\repos\NadjiPosao.com\NadjiPosao.DataAcess\obj\Debug\net10.0\NadjiPosao.DataAcess.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Marko\source\repos\NadjiPosao.com\NadjiPosao.DataAcess\obj\Debug\net10.0\NadjiPosao.DataAcess.AssemblyInfoInputs.cache
+C:\Users\Marko\source\repos\NadjiPosao.com\NadjiPosao.DataAcess\obj\Debug\net10.0\NadjiPosao.DataAcess.AssemblyInfo.cs
+C:\Users\Marko\source\repos\NadjiPosao.com\NadjiPosao.DataAcess\obj\Debug\net10.0\NadjiPosao.DataAcess.csproj.CoreCompileInputs.cache
+C:\Users\Marko\source\repos\NadjiPosao.com\NadjiPosao.DataAcess\obj\Debug\net10.0\NadjiPos.3090BF62.Up2Date
+C:\Users\Marko\source\repos\NadjiPosao.com\NadjiPosao.DataAcess\obj\Debug\net10.0\NadjiPosao.DataAcess.dll
+C:\Users\Marko\source\repos\NadjiPosao.com\NadjiPosao.DataAcess\obj\Debug\net10.0\refint\NadjiPosao.DataAcess.dll
+C:\Users\Marko\source\repos\NadjiPosao.com\NadjiPosao.DataAcess\obj\Debug\net10.0\NadjiPosao.DataAcess.pdb
+C:\Users\Marko\source\repos\NadjiPosao.com\NadjiPosao.DataAcess\obj\Debug\net10.0\NadjiPosao.DataAcess.genruntimeconfig.cache
+C:\Users\Marko\source\repos\NadjiPosao.com\NadjiPosao.DataAcess\obj\Debug\net10.0\ref\NadjiPosao.DataAcess.dll

@@ -1,0 +1,15 @@
+C:\Users\Marko\source\repos\NadjiPosao.com\NadjiPosao.Application\bin\Debug\net10.0\NadjiPosao.Application.deps.json
+C:\Users\Marko\source\repos\NadjiPosao.com\NadjiPosao.Application\bin\Debug\net10.0\NadjiPosao.Application.dll
+C:\Users\Marko\source\repos\NadjiPosao.com\NadjiPosao.Application\bin\Debug\net10.0\NadjiPosao.Application.pdb
+C:\Users\Marko\source\repos\NadjiPosao.com\NadjiPosao.Application\bin\Debug\net10.0\NadjiPosao.Domain.dll
+C:\Users\Marko\source\repos\NadjiPosao.com\NadjiPosao.Application\bin\Debug\net10.0\NadjiPosao.Domain.pdb
+C:\Users\Marko\source\repos\NadjiPosao.com\NadjiPosao.Application\obj\Debug\net10.0\NadjiPosao.Application.csproj.AssemblyReference.cache
+C:\Users\Marko\source\repos\NadjiPosao.com\NadjiPosao.Application\obj\Debug\net10.0\NadjiPosao.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Marko\source\repos\NadjiPosao.com\NadjiPosao.Application\obj\Debug\net10.0\NadjiPosao.Application.AssemblyInfoInputs.cache
+C:\Users\Marko\source\repos\NadjiPosao.com\NadjiPosao.Application\obj\Debug\net10.0\NadjiPosao.Application.AssemblyInfo.cs
+C:\Users\Marko\source\repos\NadjiPosao.com\NadjiPosao.Application\obj\Debug\net10.0\NadjiPosao.Application.csproj.CoreCompileInputs.cache
+C:\Users\Marko\source\repos\NadjiPosao.com\NadjiPosao.Application\obj\Debug\net10.0\NadjiPos.E302D755.Up2Date
+C:\Users\Marko\source\repos\NadjiPosao.com\NadjiPosao.Application\obj\Debug\net10.0\NadjiPosao.Application.dll
+C:\Users\Marko\source\repos\NadjiPosao.com\NadjiPosao.Application\obj\Debug\net10.0\refint\NadjiPosao.Application.dll
+C:\Users\Marko\source\repos\NadjiPosao.com\NadjiPosao.Application\obj\Debug\net10.0\NadjiPosao.Application.pdb
+C:\Users\Marko\source\repos\NadjiPosao.com\NadjiPosao.Application\obj\Debug\net10.0\ref\NadjiPosao.Application.dll
