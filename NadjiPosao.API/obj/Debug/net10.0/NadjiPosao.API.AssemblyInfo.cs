@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("NadjiPosao.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c78cafd981826ff14920cf34f54f365a3ecd9aec")]
 [assembly: System.Reflection.AssemblyProductAttribute("NadjiPosao.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("NadjiPosao.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

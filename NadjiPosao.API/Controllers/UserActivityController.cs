@@ -1,6 +1,7 @@
 ﻿using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using NadjiPosao.Application.DTO.Response;
+using NadjiPosao.Application.DTO.Search;
 using NadjiPosao.Application.Queries.AdminQueries;
 using NadjiPosao.Implementation;
 
@@ -20,7 +21,7 @@ namespace NadjiPosao.API.Controllers
         }
         [HttpGet]
         [Authorize]
-        public IActionResult Get([FromServices] IGetUserActivityQuery query, PagedSearch search)
+        public IActionResult Get([FromServices] IGetUserActivityQuery query,[FromQuery] UserActivitySearch search)
         {
             return Ok(_handler.ExecuteQuery(query, search));
         }

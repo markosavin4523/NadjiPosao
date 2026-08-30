@@ -13,3 +13,4 @@ C:\Users\Marko\source\repos\NadjiPosao.com\NadjiPosao.Application\obj\Debug\net1
 C:\Users\Marko\source\repos\NadjiPosao.com\NadjiPosao.Application\obj\Debug\net10.0\refint\NadjiPosao.Application.dll
 C:\Users\Marko\source\repos\NadjiPosao.com\NadjiPosao.Application\obj\Debug\net10.0\NadjiPosao.Application.pdb
 C:\Users\Marko\source\repos\NadjiPosao.com\NadjiPosao.Application\obj\Debug\net10.0\ref\NadjiPosao.Application.dll
+C:\Users\Marko\source\repos\NadjiPosao.com\NadjiPosao.Application\obj\Debug\net10.0\NadjiPosao.Application.sourcelink.json

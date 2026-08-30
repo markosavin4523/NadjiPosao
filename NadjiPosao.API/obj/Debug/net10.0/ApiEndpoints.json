@@ -273,22 +273,6 @@
   },
   {
     "ContainingType": "NadjiPosao.API.Controllers.JobPositionController",
-    "Method": "Delete",
-    "RelativePath": "api/JobPosition/{id}",
-    "HttpMethod": "DELETE",
-    "IsController": true,
-    "Order": 0,
-    "Parameters": [
-      {
-        "Name": "id",
-        "Type": "System.Int32",
-        "IsRequired": true
-      }
-    ],
-    "ReturnTypes": []
-  },
-  {
-    "ContainingType": "NadjiPosao.API.Controllers.JobPositionController",
     "Method": "Save",
     "RelativePath": "api/JobPosition/{id}/save",
     "HttpMethod": "POST",
@@ -366,6 +350,22 @@
     "Method": "Get",
     "RelativePath": "api/MyJobPosition/{id}",
     "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "NadjiPosao.API.Controllers.MyJobPositionController",
+    "Method": "Delete",
+    "RelativePath": "api/MyJobPosition/{id}",
+    "HttpMethod": "DELETE",
     "IsController": true,
     "Order": 0,
     "Parameters": [
@@ -521,9 +521,19 @@
     "Order": 0,
     "Parameters": [
       {
-        "Name": "search",
-        "Type": "NadjiPosao.Application.DTO.Response.PagedSearch",
-        "IsRequired": true
+        "Name": "Username",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Page",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "PerPage",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
       }
     ],
     "ReturnTypes": []

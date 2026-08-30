@@ -12,6 +12,7 @@ namespace NadjiPosao.Implementation.Queries
 {
     [AllowForRole(2)]
     [AllowForRole(3)]
+    [AllowForRole(1)]
     public class EfGetActorInfoQuery : EfUseCase,IGetActorInfoQuery
     {
         private IApplicationUser _actor;

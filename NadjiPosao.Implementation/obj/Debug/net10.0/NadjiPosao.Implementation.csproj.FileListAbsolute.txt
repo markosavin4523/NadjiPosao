@@ -20,3 +20,4 @@ C:\Users\Marko\source\repos\NadjiPosao.com\NadjiPosao.Implementation\obj\Debug\n
 C:\Users\Marko\source\repos\NadjiPosao.com\NadjiPosao.Implementation\obj\Debug\net10.0\NadjiPosao.Implementation.pdb
 C:\Users\Marko\source\repos\NadjiPosao.com\NadjiPosao.Implementation\obj\Debug\net10.0\ref\NadjiPosao.Implementation.dll
 C:\Users\Marko\source\repos\NadjiPosao.com\NadjiPosao.Implementation\bin\Debug\net10.0\Emails\templates\choosen.html
+C:\Users\Marko\source\repos\NadjiPosao.com\NadjiPosao.Implementation\obj\Debug\net10.0\NadjiPosao.Implementation.sourcelink.json

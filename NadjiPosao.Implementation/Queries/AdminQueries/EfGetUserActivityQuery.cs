@@ -1,5 +1,6 @@
 ﻿using Microsoft.IdentityModel.Abstractions;
 using NadjiPosao.Application.DTO.Response;
+using NadjiPosao.Application.DTO.Search;
 using NadjiPosao.Application.Extension;
 using NadjiPosao.Application.Queries.AdminQueries;
 using NadjiPosao.DataAcess;
@@ -22,12 +23,16 @@ namespace NadjiPosao.Implementation.Queries.AdminQueries
 
         public string Id => "23";
 
-        public PagedResponse<UserActivityLogDto> Execute(PagedSearch request)
+        public PagedResponse<UserActivityLogDto> Execute(UserActivitySearch request)
         {
             IQueryable<Domain.LogEntry> query = _ctx.LogEntries.OrderByDescending(x => x.CreatedAt);
-
+            if (!string.IsNullOrEmpty(request.Username))
+            {
+                query = query.Where(x => x.Actor.Contains(request.Username));
+            }
             return query.Paginate(request, x => new UserActivityLogDto
             {
+                Id = x.Id,
                 UseCaseData = x.UseCaseData,
                 Username = x.Actor,
                 ActorId = x.ActorId,

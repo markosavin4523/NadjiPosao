@@ -214,6 +214,7 @@ namespace NadjiPosao.API.Controllers
                 Email = "admin@nadjiposao.com",
                 RoleId = roleAdmin.Id,
                 ActivationCode = Guid.NewGuid().ToString(),
+                ActivatedAt = DateTime.Now,
 
             };
             var companyUser = new User
